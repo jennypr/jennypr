@@ -7,7 +7,7 @@
 
 **Exploring technology, solving problems, and building things along the way.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=500&lines=Curious+about+how+things+work;Learning+one+concept+at+a+time;Turning+ideas+into+code" alt="Typing animation" />
+
 
 </div>
 
